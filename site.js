@@ -19,7 +19,7 @@ if (spin) {
 const releases = document.getElementById('releases');
 const full = document.getElementById('full');
 if (releases || full) {
-  fetch('https://api.github.com/repos/MadisonJakens12/tikpulse-updates/releases?per_page=30').then((r) => (r.ok ? r.json() : [])).then((all) => {
+  fetch('https://api.github.com/repos/ItzDarealOdin/tikpulse-updates/releases?per_page=30').then((r) => (r.ok ? r.json() : [])).then((all) => {
     const live = all.filter((r) => !r.draft && !r.prerelease);
     if (!live.length) return;
     if (full) {
