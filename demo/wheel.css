@@ -1,0 +1,38 @@
+/* Laid out on a 1080 x 700 stage that wheel.js scales to fit the source */
+html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; }
+#stage {
+  position: absolute; left: 50%; top: 50%; width: 1080px; height: 700px; margin: -350px 0 0 -540px;
+  opacity: 0; transition: opacity .35s; font-family: "Segoe UI Black", "Arial Black", sans-serif;
+}
+.shown #stage { opacity: 1; }
+.preview:not(.shown) #stage { opacity: .38; }
+
+#box { position: absolute; left: 445px; top: 22px; width: 190px; height: 200px; transform: translateY(-40px) scale(.7); transition: transform .5s cubic-bezier(.3, 1.6, .5, 1); }
+.shown #box, .preview #box { transform: none; }
+.rolling #box { animation: wobble .42s infinite ease-in-out; }
+.landed #box { animation: hop .6s ease-out; }
+@keyframes wobble { 25% { transform: rotate(-6deg) translateY(-5px); } 75% { transform: rotate(6deg) translateY(-5px); } }
+@keyframes hop { 30% { transform: translateY(-22px) scale(1.1, 1.14); } 65% { transform: scale(1.08, .92); } }
+
+#title {
+  position: absolute; left: 50%; top: 238px; transform: translateX(-50%); padding: 7px 26px 10px; border-radius: 14px; border: 5px solid #5c0a1c;
+  background: #f0365c; box-shadow: inset 0 4px 0 #ffffff47, inset 0 -5px 0 #0000002e; color: #fff; font-size: 34px; font-weight: 900; line-height: 1.1; text-transform: uppercase; white-space: nowrap;
+}
+#title:empty { display: none; }
+#pointer { position: absolute; z-index: 2; left: 516px; top: 296px; width: 48px; height: 77px; }
+
+#window { position: absolute; left: 0; top: 336px; width: 1080px; height: 262px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
+#strip { position: absolute; left: 0; top: 0; height: 100%; display: flex; align-items: center; will-change: transform; }
+.slot { flex: none; display: grid; place-items: center; }
+.slot .card { transition: transform .35s cubic-bezier(.3, 1.8, .5, 1), opacity .35s; }
+.landed .slot .card { opacity: .4; transform: scale(.88); }
+.landed .slot.won .card { opacity: 1; transform: scale(1.12); }
+
+#who {
+  position: absolute; left: 50%; top: 612px; max-width: 900px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 6px 26px 9px; border-radius: 40px;
+  background: #1e0f2be0; color: #fff; font: 700 32px/1.25 "Segoe UI", sans-serif; opacity: 0; transform: translate(-50%, 16px); transition: opacity .3s, transform .3s;
+}
+.landed #who:not(:empty) { opacity: 1; transform: translate(-50%, 0); }
+
+#confetti i { position: absolute; left: 540px; top: 440px; width: 14px; height: 20px; border-radius: 3px; animation: fly 1.5s cubic-bezier(.15, .7, .4, 1) forwards; }
+@keyframes fly { to { transform: translate(var(--x), var(--y)) rotate(var(--r)); opacity: 0; } }

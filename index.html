@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikPulse: interactive tools for TikTok LIVE</title>
+<meta name="description" content="TikPulse is a free Windows app for TikTok LIVE streamers, with a lucky wheel overlay that appears when it spins and hides when it is done.">
+<meta property="og:title" content="TikPulse: interactive tools for TikTok LIVE">
+<meta property="og:description" content="TikPulse is a free Windows app for TikTok LIVE streamers, with a lucky wheel overlay that appears when it spins and hides when it is done.">
+<meta name="theme-color" content="#ff5470">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Unbounded:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wide"><a class="logo" href="index.html"><svg viewBox="0 0 64 32" aria-hidden="true"><path d="M2 17h13l6-12 10 23 8-17 4 6h19" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>TikPulse</a>
+<nav aria-label="Main"><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="whats-new.html">What's new</a><a href="contact.html">Contact</a></nav>
+<a class="button dark" href="download.html">Download</a></div></header>
+<main id="main">
+<section class="hero"><div class="wide split">
+  <div>
+    <h1>Give your TikTok LIVE a lucky wheel</h1>
+    <p class="lead">TikPulse is a free Windows app for streamers. The wheel shows up on your stream when it spins, then gets out of the way.</p>
+    <p class="buttons"><a class="button dark" href="download.html">Download for Windows</a><button class="button line" id="spin" type="button">Spin the wheel</button></p>
+    <p class="fine">Windows 10 and 11. Free. TikPulse is new and still being built.</p>
+  </div>
+  <iframe id="wheel" src="demo/wheel.html?preview" title="Lucky wheel demo" tabindex="-1"></iframe>
+</div><svg class="pulse" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 52h330l26-34 40 62 34-46 16 18h260l22-26 34 48 30-60 26 38h382"/></svg></section>
+<section class="white"><div class="wide">
+  <h2>On your stream in three steps</h2>
+  <ol class="steps">
+    <li><b>Make it yours</b><span>Type your rewards, pick colours and set how often each one comes up.</span></li>
+    <li><b>Copy the overlay link</b><span>Add it to TikTok LIVE Studio, OBS or any streaming app that can show a web link.</span></li>
+    <li><b>Press Spin now</b><span>The wheel fades in, lands on a reward with sound and confetti, and disappears.</span></li>
+  </ol>
+  <div class="window"><img src="img/wheel-page.webp" alt="The Lucky wheel page in TikPulse, with a preview of the wheel and its settings" width="1360" height="800" loading="lazy"></div>
+</div></section>
+<section class="plum"><div class="wide two">
+  <div><h2>Works today</h2><ul class="checks yes"><li><b>Lucky wheel overlay</b><span>Appears on your stream when it spins and goes away after the reward.</span></li><li><b>Profiles</b><span>Keep a profile for each kind of stream, each with its own TikTok name.</span></li><li><b>Four languages</b><span>English, Spanish, French and German.</span></li><li><b>Built-in updates</b><span>Press Check for updates, then Update. No new files to download by hand.</span></li><li><b>Quick search</b><span>Press Ctrl K and type to jump to any page.</span></li></ul></div>
+  <div><h2>Being built</h2><ul class="checks soon"><li><b>TikTok LIVE connection</b><span>Reads gifts, follows and chat from your live. Most of the features here depend on it.</span></li><li><b>Gifts that spin the wheel</b><span>You can already set them up and test them in the app.</span></li><li><b>Text to speech</b><span>Reads chat messages out loud.</span></li><li><b>Sound Alerts</b><span>Plays a sound when something happens on your live.</span></li><li><b>Events</b><span>Choose what happens for each gift, follow or command.</span></li><li><b>Gift Browser</b><span>Look up TikTok gifts.</span></li><li><b>Import from TikFinity</b><span>Bring your existing setup with you.</span></li></ul></div>
+</div></section>
+<section class="white"><div class="wide split even">
+  <div><h2>Your settings stay on your PC</h2><p>TikPulse never asks for your TikTok password and has no account to create. It installs without administrator rights, and the overlay link only opens on your own computer.</p><p><a class="button coral" href="features.html">See every feature</a></p></div>
+  <div class="window"><img src="img/profiles.webp" alt="Choosing between streamer profiles in TikPulse" width="500" height="330" loading="lazy"></div>
+</div></section></main>
+<footer><div class="wide"><div><a class="logo" href="index.html"><svg viewBox="0 0 64 32" aria-hidden="true"><path d="M2 17h13l6-12 10 23 8-17 4 6h19" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>TikPulse</a><p>Interactive tools for TikTok LIVE, for Windows.</p></div>
+<nav aria-label="Footer"><a href="download.html">Download</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="whats-new.html">What's new</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+<p class="fine">TikPulse is an independent project. It isn't made, approved or supported by TikTok or ByteDance.</p></div></footer>
+<script src="site.js"></script>
+</body>
+</html>

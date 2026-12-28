@@ -1,0 +1,18 @@
+/* --u is 1% of the card's size, so a card looks the same at any size */
+.card {
+  --top: #ffb14a; --base: #f47a16; --rim: #ffd9a0; --deep: #7a3300;
+  position: relative; flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  border-radius: calc(var(--u) * 20); border: calc(var(--u) * 3) solid var(--rim);
+  background: linear-gradient(var(--top), var(--base) 62%);
+  box-shadow: 0 0 0 calc(var(--u) * 2.5) var(--deep), inset 0 calc(var(--u) * -6) 0 #0000002e, inset 0 calc(var(--u) * 5) 0 #ffffff40;
+  color: #fff; font-family: "Segoe UI Black", "Arial Black", sans-serif; font-weight: 900; line-height: 1; text-transform: uppercase; white-space: nowrap;
+}
+.card::before { content: ""; position: absolute; left: 11%; top: 11%; width: 13%; height: 8%; border-radius: 50%; background: #ffffffb0; transform: rotate(-22deg); }
+.card span { position: relative; -webkit-text-stroke: calc(var(--u) * 5.5) var(--deep); paint-order: stroke fill; }
+.c-cyan { --top: #54dcf5; --base: #109cc4; --rim: #b5f1fc; --deep: #064459; }
+.c-green { --top: #7be058; --base: #30a02a; --rim: #c9f7b4; --deep: #124a10; }
+.c-gold { --top: #ffd957; --base: #eba20c; --rim: #fff0b0; --deep: #6b4300; }
+.c-red { --top: #ff6a7c; --base: #dc1f41; --rim: #ffb9c2; --deep: #64081a; }
+.c-purple { --top: #b98af8; --base: #7a3fd0; --rim: #e0ccff; --deep: #341468; }
+.c-pink { --top: #ff93d0; --base: #e0459f; --rim: #ffd0eb; --deep: #6c1048; }
+.c-blue { --top: #6ba8ff; --base: #2360d6; --rim: #c3dbff; --deep: #0b2a6b; }

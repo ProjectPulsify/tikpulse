@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TikPulse lucky wheel</title>
+<link rel="stylesheet" href="card.css">
+<link rel="stylesheet" href="wheel.css">
+</head>
+<body>
+<div id="stage">
+  <svg id="box" viewBox="0 0 200 210" aria-hidden="true">
+    <g stroke="#5c0a1c" stroke-width="7" stroke-linejoin="round">
+      <path d="M100 8 188 46 100 86 12 46z" fill="#ff8d99"/>
+      <path d="M12 46 100 86v116L18 160z" fill="#f0365c"/>
+      <path d="M188 46 100 86v116l82-42z" fill="#c4183c"/>
+    </g>
+    <path d="M22 60 44 70 36 158 26 153z" fill="#fff" opacity=".2"/>
+    <g fill="#fff" stroke="#5c0a1c" stroke-width="9" paint-order="stroke" font-family="Segoe UI Black, Arial Black, sans-serif" font-weight="900" text-anchor="middle">
+      <text font-size="86" transform="matrix(1 .455 0 1 56 154)">?</text>
+      <text font-size="86" transform="matrix(1 -.455 0 1 144 154)">?</text>
+      <text font-size="50" transform="matrix(1.1 -.5 1.1 .5 91 57)">?</text>
+    </g>
+  </svg>
+  <div id="title"></div>
+  <svg id="pointer" viewBox="0 0 40 64" aria-hidden="true"><path d="M20 3 37 24 20 61 3 24z" fill="#f0365c" stroke="#5c0a1c" stroke-width="5" stroke-linejoin="round"/><path d="M20 8 31 24 20 27 9 24z" fill="#ffb3bd"/></svg>
+  <div id="window"><div id="strip"></div></div>
+  <div id="who"></div>
+  <div id="confetti"></div>
+</div>
+<script src="demo.js"></script>
+<script src="card.js"></script>
+<script src="wheel.js"></script>
+</body>
+</html>
